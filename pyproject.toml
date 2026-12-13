@@ -1,0 +1,14 @@
+[project]
+name = "linux-forensic-timeline"
+version = "0.1.0"
+description = "Merge Linux logs, shell history, login records and file times into one verifiable timeline"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Muhammad Daniyal Mirza"}]
+
+[project.scripts]
+lft = "lft.__main__:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,183 @@
+Dec  7 04:00:01 web01 CRON[3007]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 04:00:02 web01 CRON[3007]: pam_unix(cron:session): session closed for user root
+Dec  7 05:00:01 web01 CRON[3014]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 05:00:02 web01 CRON[3014]: pam_unix(cron:session): session closed for user root
+Dec  7 06:00:01 web01 CRON[3021]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 06:00:02 web01 CRON[3021]: pam_unix(cron:session): session closed for user root
+Dec  7 07:00:01 web01 CRON[3028]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 07:00:02 web01 CRON[3028]: pam_unix(cron:session): session closed for user root
+Dec  7 08:00:01 web01 CRON[3035]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 08:00:02 web01 CRON[3035]: pam_unix(cron:session): session closed for user root
+Dec  7 09:00:01 web01 CRON[3042]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 09:00:02 web01 CRON[3042]: pam_unix(cron:session): session closed for user root
+Dec  7 10:00:01 web01 CRON[3049]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 10:00:02 web01 CRON[3049]: pam_unix(cron:session): session closed for user root
+Dec  7 10:31:12 web01 sshd[1107]: Accepted publickey for alice from 10.0.0.5 port 52114 ssh2: ED25519 SHA256:Qm9vZ3l0ZXN0a2V5
+Dec  7 10:31:13 web01 sshd[1107]: pam_unix(sshd:session): session opened for user alice(uid=1000) by (uid=0)
+Dec  7 10:33:12 web01 sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt-get update
+Dec  7 10:45:12 web01 sshd[1107]: pam_unix(sshd:session): session closed for user alice
+Dec  7 11:00:01 web01 CRON[3056]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 11:00:02 web01 CRON[3056]: pam_unix(cron:session): session closed for user root
+Dec  7 12:00:01 web01 CRON[3063]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 12:00:02 web01 CRON[3063]: pam_unix(cron:session): session closed for user root
+Dec  7 13:00:01 web01 CRON[3070]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 13:00:02 web01 CRON[3070]: pam_unix(cron:session): session closed for user root
+Dec  7 14:00:01 web01 CRON[3077]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 14:00:02 web01 CRON[3077]: pam_unix(cron:session): session closed for user root
+Dec  7 15:00:01 web01 CRON[3084]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 15:00:02 web01 CRON[3084]: pam_unix(cron:session): session closed for user root
+Dec  7 16:00:01 web01 CRON[3091]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 16:00:02 web01 CRON[3091]: pam_unix(cron:session): session closed for user root
+Dec  7 17:00:01 web01 CRON[3098]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 17:00:02 web01 CRON[3098]: pam_unix(cron:session): session closed for user root
+Dec  7 18:00:01 web01 CRON[3105]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 18:00:02 web01 CRON[3105]: pam_unix(cron:session): session closed for user root
+Dec  7 19:00:01 web01 CRON[3112]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 19:00:02 web01 CRON[3112]: pam_unix(cron:session): session closed for user root
+Dec  7 20:00:01 web01 CRON[3119]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 20:00:02 web01 CRON[3119]: pam_unix(cron:session): session closed for user root
+Dec  7 21:00:01 web01 CRON[3126]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 21:00:02 web01 CRON[3126]: pam_unix(cron:session): session closed for user root
+Dec  7 22:00:01 web01 CRON[3133]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 22:00:02 web01 CRON[3133]: pam_unix(cron:session): session closed for user root
+Dec  7 23:00:01 web01 CRON[3140]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  7 23:00:02 web01 CRON[3140]: pam_unix(cron:session): session closed for user root
+Dec  8 00:00:01 web01 CRON[3147]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 00:00:02 web01 CRON[3147]: pam_unix(cron:session): session closed for user root
+Dec  8 01:00:01 web01 CRON[3154]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 01:00:02 web01 CRON[3154]: pam_unix(cron:session): session closed for user root
+Dec  8 02:00:01 web01 CRON[3161]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 02:00:02 web01 CRON[3161]: pam_unix(cron:session): session closed for user root
+Dec  8 03:00:01 web01 CRON[3168]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 03:00:02 web01 CRON[3168]: pam_unix(cron:session): session closed for user root
+Dec  8 04:00:01 web01 CRON[3175]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 04:00:02 web01 CRON[3175]: pam_unix(cron:session): session closed for user root
+Dec  8 05:00:01 web01 CRON[3182]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 05:00:02 web01 CRON[3182]: pam_unix(cron:session): session closed for user root
+Dec  8 06:00:01 web01 CRON[3189]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 06:00:02 web01 CRON[3189]: pam_unix(cron:session): session closed for user root
+Dec  8 07:00:01 web01 CRON[3196]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 07:00:02 web01 CRON[3196]: pam_unix(cron:session): session closed for user root
+Dec  8 08:00:01 web01 CRON[3203]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 08:00:02 web01 CRON[3203]: pam_unix(cron:session): session closed for user root
+Dec  8 09:00:01 web01 CRON[3210]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 09:00:02 web01 CRON[3210]: pam_unix(cron:session): session closed for user root
+Dec  8 10:00:01 web01 CRON[3217]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 10:00:02 web01 CRON[3217]: pam_unix(cron:session): session closed for user root
+Dec  8 10:28:12 web01 sshd[1108]: Accepted publickey for alice from 10.0.0.5 port 52114 ssh2: ED25519 SHA256:Qm9vZ3l0ZXN0a2V5
+Dec  8 10:28:13 web01 sshd[1108]: pam_unix(sshd:session): session opened for user alice(uid=1000) by (uid=0)
+Dec  8 10:30:12 web01 sudo:    alice : TTY=pts/0 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt-get update
+Dec  8 10:42:12 web01 sshd[1108]: pam_unix(sshd:session): session closed for user alice
+Dec  8 11:00:01 web01 CRON[3224]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 11:00:02 web01 CRON[3224]: pam_unix(cron:session): session closed for user root
+Dec  8 12:00:01 web01 CRON[3231]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 12:00:02 web01 CRON[3231]: pam_unix(cron:session): session closed for user root
+Dec  8 13:00:01 web01 CRON[3238]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 13:00:02 web01 CRON[3238]: pam_unix(cron:session): session closed for user root
+Dec  8 14:00:01 web01 CRON[3245]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 14:00:02 web01 CRON[3245]: pam_unix(cron:session): session closed for user root
+Dec  8 15:00:01 web01 CRON[3252]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 15:00:02 web01 CRON[3252]: pam_unix(cron:session): session closed for user root
+Dec  8 16:00:01 web01 CRON[3259]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 16:00:02 web01 CRON[3259]: pam_unix(cron:session): session closed for user root
+Dec  8 17:00:01 web01 CRON[3266]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 17:00:02 web01 CRON[3266]: pam_unix(cron:session): session closed for user root
+Dec  8 18:00:01 web01 CRON[3273]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 18:00:02 web01 CRON[3273]: pam_unix(cron:session): session closed for user root
+Dec  8 19:00:01 web01 CRON[3280]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 19:00:02 web01 CRON[3280]: pam_unix(cron:session): session closed for user root
+Dec  8 20:00:01 web01 CRON[3287]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 20:00:02 web01 CRON[3287]: pam_unix(cron:session): session closed for user root
+Dec  8 21:00:01 web01 CRON[3294]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 21:00:02 web01 CRON[3294]: pam_unix(cron:session): session closed for user root
+Dec  8 22:00:01 web01 CRON[3301]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 22:00:02 web01 CRON[3301]: pam_unix(cron:session): session closed for user root
+Dec  8 23:00:01 web01 CRON[3308]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  8 23:00:02 web01 CRON[3308]: pam_unix(cron:session): session closed for user root
+Dec  9 00:00:01 web01 CRON[3315]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 00:00:02 web01 CRON[3315]: pam_unix(cron:session): session closed for user root
+Dec  9 01:00:01 web01 CRON[3322]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 01:00:02 web01 CRON[3322]: pam_unix(cron:session): session closed for user root
+Dec  9 01:02:05 web01 sshd[5200]: Failed password for root from 203.0.113.45 port 50611 ssh2
+Dec  9 01:02:12 web01 sshd[5201]: Invalid user admin from 203.0.113.45 port 52937
+Dec  9 01:02:14 web01 sshd[5201]: Failed password for invalid user admin from 203.0.113.45 port 52937 ssh2
+Dec  9 01:02:27 web01 sshd[5202]: Failed password for deploy from 203.0.113.45 port 41582 ssh2
+Dec  9 01:02:33 web01 sshd[5203]: Invalid user test from 203.0.113.45 port 57559
+Dec  9 01:02:35 web01 sshd[5203]: Failed password for invalid user test from 203.0.113.45 port 57559 ssh2
+Dec  9 01:02:41 web01 sshd[5204]: Invalid user ubuntu from 203.0.113.45 port 51982
+Dec  9 01:02:43 web01 sshd[5204]: Failed password for invalid user ubuntu from 203.0.113.45 port 51982 ssh2
+Dec  9 01:02:55 web01 sshd[5205]: Failed password for deploy from 203.0.113.45 port 41900 ssh2
+Dec  9 01:03:07 web01 sshd[5206]: Failed password for root from 203.0.113.45 port 47035 ssh2
+Dec  9 01:03:13 web01 sshd[5207]: Invalid user oracle from 203.0.113.45 port 42816
+Dec  9 01:03:15 web01 sshd[5207]: Failed password for invalid user oracle from 203.0.113.45 port 42816 ssh2
+Dec  9 01:03:26 web01 sshd[5208]: Failed password for root from 203.0.113.45 port 53702 ssh2
+Dec  9 01:03:32 web01 sshd[5209]: Invalid user admin from 203.0.113.45 port 47886
+Dec  9 01:03:34 web01 sshd[5209]: Failed password for invalid user admin from 203.0.113.45 port 47886 ssh2
+Dec  9 01:03:42 web01 sshd[5210]: Failed password for deploy from 203.0.113.45 port 58056 ssh2
+Dec  9 01:03:51 web01 sshd[5211]: Invalid user test from 203.0.113.45 port 41936
+Dec  9 01:03:53 web01 sshd[5211]: Failed password for invalid user test from 203.0.113.45 port 41936 ssh2
+Dec  9 01:04:03 web01 sshd[5212]: Invalid user ubuntu from 203.0.113.45 port 44056
+Dec  9 01:04:05 web01 sshd[5212]: Failed password for invalid user ubuntu from 203.0.113.45 port 44056 ssh2
+Dec  9 01:04:14 web01 sshd[5213]: Failed password for deploy from 203.0.113.45 port 59103 ssh2
+Dec  9 01:04:22 web01 sshd[5214]: Failed password for root from 203.0.113.45 port 58910 ssh2
+Dec  9 01:04:32 web01 sshd[5215]: Invalid user oracle from 203.0.113.45 port 52998
+Dec  9 01:04:34 web01 sshd[5215]: Failed password for invalid user oracle from 203.0.113.45 port 52998 ssh2
+Dec  9 01:04:42 web01 sshd[5216]: Failed password for root from 203.0.113.45 port 47244 ssh2
+Dec  9 01:04:48 web01 sshd[5217]: Invalid user admin from 203.0.113.45 port 58240
+Dec  9 01:04:50 web01 sshd[5217]: Failed password for invalid user admin from 203.0.113.45 port 58240 ssh2
+Dec  9 01:04:59 web01 sshd[5218]: Failed password for deploy from 203.0.113.45 port 49489 ssh2
+Dec  9 01:05:08 web01 sshd[5219]: Invalid user test from 203.0.113.45 port 44726
+Dec  9 01:05:10 web01 sshd[5219]: Failed password for invalid user test from 203.0.113.45 port 44726 ssh2
+Dec  9 01:05:20 web01 sshd[5220]: Invalid user ubuntu from 203.0.113.45 port 43859
+Dec  9 01:05:22 web01 sshd[5220]: Failed password for invalid user ubuntu from 203.0.113.45 port 43859 ssh2
+Dec  9 01:05:34 web01 sshd[5221]: Failed password for deploy from 203.0.113.45 port 50108 ssh2
+Dec  9 01:05:46 web01 sshd[5222]: Failed password for root from 203.0.113.45 port 45922 ssh2
+Dec  9 01:05:52 web01 sshd[5223]: Invalid user oracle from 203.0.113.45 port 59057
+Dec  9 01:05:54 web01 sshd[5223]: Failed password for invalid user oracle from 203.0.113.45 port 59057 ssh2
+Dec  9 01:06:06 web01 sshd[5224]: Failed password for root from 203.0.113.45 port 46156 ssh2
+Dec  9 01:06:14 web01 sshd[5225]: Invalid user admin from 203.0.113.45 port 43192
+Dec  9 01:06:16 web01 sshd[5225]: Failed password for invalid user admin from 203.0.113.45 port 43192 ssh2
+Dec  9 01:06:28 web01 sshd[5226]: Failed password for deploy from 203.0.113.45 port 42057 ssh2
+Dec  9 01:06:38 web01 sshd[5227]: Invalid user test from 203.0.113.45 port 41953
+Dec  9 01:06:40 web01 sshd[5227]: Failed password for invalid user test from 203.0.113.45 port 41953 ssh2
+Dec  9 01:06:50 web01 sshd[5228]: Invalid user ubuntu from 203.0.113.45 port 46748
+Dec  9 01:06:52 web01 sshd[5228]: Failed password for invalid user ubuntu from 203.0.113.45 port 46748 ssh2
+Dec  9 01:07:03 web01 sshd[5229]: Failed password for deploy from 203.0.113.45 port 57423 ssh2
+Dec  9 01:07:14 web01 sshd[5230]: Failed password for root from 203.0.113.45 port 50293 ssh2
+Dec  9 01:07:23 web01 sshd[5231]: Invalid user oracle from 203.0.113.45 port 59187
+Dec  9 01:07:25 web01 sshd[5231]: Failed password for invalid user oracle from 203.0.113.45 port 59187 ssh2
+Dec  9 01:07:36 web01 sshd[5232]: Failed password for root from 203.0.113.45 port 51848 ssh2
+Dec  9 01:07:44 web01 sshd[5233]: Invalid user admin from 203.0.113.45 port 48140
+Dec  9 01:07:46 web01 sshd[5233]: Failed password for invalid user admin from 203.0.113.45 port 48140 ssh2
+Dec  9 01:07:55 web01 sshd[5234]: Failed password for deploy from 203.0.113.45 port 47998 ssh2
+Dec  9 01:08:01 web01 sshd[5235]: Invalid user test from 203.0.113.45 port 58822
+Dec  9 01:08:03 web01 sshd[5235]: Failed password for invalid user test from 203.0.113.45 port 58822 ssh2
+Dec  9 01:08:11 web01 sshd[5236]: Invalid user ubuntu from 203.0.113.45 port 57209
+Dec  9 01:08:13 web01 sshd[5236]: Failed password for invalid user ubuntu from 203.0.113.45 port 57209 ssh2
+Dec  9 01:08:24 web01 sshd[5237]: Failed password for deploy from 203.0.113.45 port 51255 ssh2
+Dec  9 01:08:37 web01 sshd[5238]: Failed password for root from 203.0.113.45 port 54707 ssh2
+Dec  9 01:08:45 web01 sshd[5239]: Invalid user oracle from 203.0.113.45 port 59954
+Dec  9 01:08:47 web01 sshd[5239]: Failed password for invalid user oracle from 203.0.113.45 port 59954 ssh2
+Dec  9 01:08:55 web01 sshd[5240]: Failed password for root from 203.0.113.45 port 43868 ssh2
+Dec  9 01:09:05 web01 sshd[5241]: Invalid user admin from 203.0.113.45 port 53701
+Dec  9 01:09:07 web01 sshd[5241]: Failed password for invalid user admin from 203.0.113.45 port 53701 ssh2
+Dec  9 01:09:52 web01 sshd[5301]: Accepted password for deploy from 203.0.113.45 port 51544 ssh2
+Dec  9 01:09:53 web01 sshd[5301]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Dec  9 01:20:00 web01 sudo:   deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/usr/bin/tar czf /tmp/.w.tgz /var/www
+Dec  9 01:27:04 web01 sshd[5301]: pam_unix(sshd:session): session closed for user deploy
+Dec  9 02:00:01 web01 CRON[3329]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 02:00:02 web01 CRON[3329]: pam_unix(cron:session): session closed for user root
+Dec  9 03:00:01 web01 CRON[3336]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 03:00:02 web01 CRON[3336]: pam_unix(cron:session): session closed for user root
+Dec  9 04:00:01 web01 CRON[3343]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 04:00:02 web01 CRON[3343]: pam_unix(cron:session): session closed for user root
+Dec  9 05:00:01 web01 CRON[3350]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 05:00:02 web01 CRON[3350]: pam_unix(cron:session): session closed for user root
+Dec  9 06:00:01 web01 CRON[3357]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 06:00:02 web01 CRON[3357]: pam_unix(cron:session): session closed for user root
+Dec  9 07:00:01 web01 CRON[3364]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 07:00:02 web01 CRON[3364]: pam_unix(cron:session): session closed for user root
+Dec  9 08:00:01 web01 CRON[3371]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 08:00:02 web01 CRON[3371]: pam_unix(cron:session): session closed for user root
+Dec  9 09:00:01 web01 CRON[3378]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec  9 09:00:02 web01 CRON[3378]: pam_unix(cron:session): session closed for user root
